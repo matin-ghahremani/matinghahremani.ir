@@ -1,0 +1,15 @@
+MATIN GHAHREMANI — REPAIRED, OPTIMIZED SITE
+
+This is the public GitHub Pages package for matinghahremani.ir, with the new portrait.
+
+1. Unzip this archive locally.
+2. Publish the EXTRACTED CONTENTS to the configured GitHub Pages source directory: index.html, assets/, CNAME, .nojekyll, sitemap.xml, robots.txt, 404.html and the legacy redirect pages. Do not upload the ZIP itself as the website.
+3. Keep assets/ next to index.html; do not upload index.html alone.
+4. Preserve the current custom-domain setting and DNS. This package CNAME contains matinghahremani.ir.
+5. Verify the GitHub Pages deployment succeeds, then reload https://matinghahremani.ir/. The HTML should be about 53 KB, not 18 MB.
+
+GitHub Pages ignores .htaccess, _headers and _redirects; the included legacy HTML redirect pages work there. .nojekyll disables Jekyll processing for this static release.
+
+Images and fonts are separate. Below-the-fold photos use native lazy loading and responsive sizes. Full images and video load on demand. The uploaded portrait is used in the profile, avatar and sharing card.
+
+The private ChatGPT preview is separate from your GitHub-hosted domain. Updating that preview does not update matinghahremani.ir.
